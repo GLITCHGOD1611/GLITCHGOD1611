@@ -2,7 +2,7 @@
 
 **He/Him | IT Student @ SVPM | Full-Stack & Android Dev**
 
-![Omkar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GLITCHGOD1611&show_icons=true&theme=radical)
+![Profile Banner](https://github.com/GLITCHGOD1611/GLITCHGOD1611/blob/main/banner.png)
 
 ---
 
