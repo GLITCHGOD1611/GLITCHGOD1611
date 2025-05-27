@@ -2,7 +2,7 @@
 
 **He/Him | IT Student @ SVPM | Full-Stack & Android Dev**
 
-![Profile Banner](https://github.com/GLITCHGOD1611/GLITCHGOD1611/blob/main/IMG_20250215_092609%20(3).jpg)
+<img src="https://github.com/GLITCHGOD1611/GLITCHGOD1611/blob/main/IMG_20250215_092609%20(3).jpg" alt="Profile Banner" width="500"/>
 
 
 ---
