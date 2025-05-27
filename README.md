@@ -1,22 +1,56 @@
-## Hi there 👋
+# 👋 Hello, I'm Omkar Deshmane!
 
+**He/Him | IT Student @ SVPM | Full-Stack & Android Dev**
 
-<div align="left">
+![Profile Banner](https://github.com/omkardeshmane/omkardeshmane/blob/main/banner.png)
 
-<p><strong>GLITCHGOD1611/GLITCHGOD1611</strong> is a ✨ <em>special</em> ✨ repository because its <code>README.md</code> (this file) appears on your GitHub profile.</p>
+---
 
-<p>Here are some ideas to get you started:</p>
+### 🚀 About Me
+I’m a dedicated Information Technology student at **SVPM Institute of Technology and Engineering** with a focus on full-stack development. My recent internship at **Prix Corporation** had me building a **College Information Management System** using:
 
-<ul>
-    <li>🔭 I’m currently working on ...</li>
-    <li>🌱 I’m currently learning ...</li>
-    <li>👯 I’m looking to collaborate on ...</li>
-    <li>🤔 I’m looking for help with ...</li>
-    <li>💬 Ask me about ...</li>
-    <li>📫 How to reach me: ...</li>
-    <li>😄 Pronouns: ...</li>
-    <li>⚡ Fun fact: ...</li>
-</ul>
+- **Angular**
+- **Bootstrap**
+- **Express.js**
+- **MySQL**
 
-</div>
+I’m passionate about developing real-world web and mobile apps that solve complex problems and bring innovative ideas to life!
 
+---
+
+### 🛠️ Tech Stack
+- **Languages:** C, C++, Java, JavaScript
+- **Frontend:** HTML, CSS, Bootstrap, Angular, Figma
+- **Backend:** Express.js, Node.js, PHP
+- **Database:** MySQL
+- **Version Control:** Git, GitHub
+
+---
+
+### 🎯 Current Goals
+- 🚀 Building more real-world web and mobile applications
+- 📚 Expanding my knowledge in modern web development
+- 🤝 Collaborating on exciting projects that make an impact
+
+---
+
+### 📫 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/omkar-deshmane-526155340/)
+- 💻 [GitHub](https://github.com/omkardeshmane)
+
+---
+
+> “Hello World, I'm building something amazing!”
+
+---
+
+### ⚡ Fun Fact
+I believe in continuous learning, growth, and creating solutions that matter!
+
+---
+
+![Omkar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=omkardeshmane&show_icons=true&theme=radical)
+
+---
+
+**Thanks for stopping by! Let’s build something awesome together!**
