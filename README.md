@@ -49,7 +49,7 @@ I believe in continuous learning, growth, and creating solutions that matter!
 
 ---
 
-![Omkar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=omkardeshmane&show_icons=true&theme=radical)
+![Omkar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GLITCHGOD1611&show_icons=true&theme=radical)
 
 ---
 
